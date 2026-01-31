@@ -1,10 +1,24 @@
-# How to work with LDAP
+
+# How to work with Application
+* Prerequisite: Docker
+
+## With Batch File
+1. Start Docker Daemon
+2. Run `./start.bat` in root to start the application
+
+3. See LDAP UI at `localhost:8080`
+
+4. Login with `cn=admin,dc=abhinaik,dc=com` and `admin`
+
+5. Run `./stop.bat` in root to stop the application
+
+## Without Batch file
 
 1. Start the Docker Daemon.
 
 2. Run `docker compose up -d` in the root directory
 
-3. See LDAP Data at `localhost:8080`
+3. See LDAP Data at `localhost:8080` after login with `cn=admin,dc=abhinaik,dc=com` and `admin`
 ![alt text](image.png)
 
 4. Add base, users and groups file to LDAP
