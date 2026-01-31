@@ -1,0 +1,71 @@
+dn: uid=student1,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student1
+sn: One
+cn: Student One
+userPassword: password1
+
+dn: uid=student2,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student2
+sn: Two
+cn: Student Two
+userPassword: password2
+
+dn: uid=student3,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student3
+sn: Three
+cn: Student Three
+userPassword: password3
+
+dn: uid=student4,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student4
+sn: Four
+cn: Student Four
+userPassword: password4
+
+dn: uid=student5,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student5
+sn: Five
+cn: Student Five
+userPassword: password5
+
+dn: uid=student6,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student6
+sn: Six
+cn: Student Six
+userPassword: password6
+
+dn: uid=student7,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student7
+sn: Seven
+cn: Student Seven
+userPassword: password7
+
+dn: uid=student8,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student8
+sn: Eight
+cn: Student Eight
+userPassword: password8
+
+dn: uid=student9,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student9
+sn: Nine
+cn: Student Nine
+userPassword: password9
+
+dn: uid=student10,ou=People,dc=abhinaik,dc=com
+objectClass: inetOrgPerson
+uid: student10
+sn: Ten
+cn: Student Ten
+userPassword: password10
+
+

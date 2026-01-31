@@ -1,0 +1,21 @@
+dn: cn=GroupA,ou=Groups,dc=abhinaik,dc=com
+objectClass: groupOfNames
+cn: GroupA
+member: uid=student1,ou=People,dc=abhinaik,dc=com
+member: uid=student2,ou=People,dc=abhinaiik,dc=com
+member: uid=student3,ou=People,dc=abhinaiik,dc=com
+member: uid=student4,ou=People,dc=abhinaiik,dc=com
+
+dn: cn=GroupB,ou=Groups,dc=abhinaik,dc=com
+objectClass: groupOfNames
+cn: GroupB
+member: uid=student5,ou=People,dc=abhinaiik,dc=com
+member: uid=student6,ou=People,dc=abhinaiik,dc=com
+member: uid=student7,ou=People,dc=abhinaiik,dc=com
+
+dn: cn=GroupC,ou=Groups,dc=abhinaik,dc=com
+objectClass: groupOfNames
+cn: GroupC
+member: uid=student8,ou=People,dc=abhinaiik,dc=com
+member: uid=student9,ou=People,dc=abhinaiik,dc=com
+member: uid=student10,ou=People,dc=abhinaiik,dc=com

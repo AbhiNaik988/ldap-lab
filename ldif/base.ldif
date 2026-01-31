@@ -1,0 +1,7 @@
+dn: ou=People,dc=abhinaik,dc=com
+objectClass: organizationalUnit
+ou: People
+
+dn: ou=Groups,dc=abhinaik,dc=com
+objectClass: organizationalUnit
+ou: Groups
